@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Fouad Lotfy Fouad | Data Analyst</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+:root{--dark:#0f172a;--blue:#2563eb;--light:#60a5fa;--bg:#f8fafc;--text:#334155;--white:#fff}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+header{background:rgba(15,23,42,.97);padding:18px 7%;position:sticky;top:0;z-index:1000;box-shadow:0 4px 20px rgba(0,0,0,.15)}
+nav{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+.logo{color:#fff;font-size:22px;font-weight:bold}.logo span{color:var(--light)}
+nav ul{display:flex;gap:18px;list-style:none}nav a{color:#fff;text-decoration:none;font-size:13px}nav a:hover{color:var(--light)}
+section{padding:85px 7%}.section-container{max-width:1100px;margin:auto}
+.hero{min-height:92vh;display:flex;align-items:center;background:linear-gradient(135deg,#eff6ff,#f8fafc);padding:70px 7%}
+.hero-container{max-width:1100px;width:100%;margin:auto;display:grid;grid-template-columns:1fr 330px;gap:70px;align-items:center}
+.hero-text h4{color:var(--blue);font-size:18px;margin-bottom:12px}.hero-text h1{color:var(--dark);font-size:50px;line-height:1.15;margin-bottom:15px}
+.hero-text h2{color:var(--blue);font-size:27px;margin-bottom:18px}.hero-text p{max-width:650px;font-size:18px;color:#64748b;margin-bottom:30px}
+.buttons{display:flex;gap:15px;flex-wrap:wrap}.btn{display:inline-block;padding:13px 24px;border-radius:8px;text-decoration:none;font-weight:bold;transition:.3s}
+.btn-primary{background:var(--blue);color:#fff}.btn-primary:hover{background:#1d4ed8;transform:translateY(-2px)}
+.btn-secondary{border:2px solid var(--blue);color:var(--blue);background:#fff}.btn-secondary:hover{background:var(--blue);color:#fff}
+.image-container{display:flex;justify-content:center}.image-wrapper{width:300px;height:300px;border-radius:50%;padding:8px;background:linear-gradient(135deg,#2563eb,#60a5fa);box-shadow:0 20px 50px rgba(37,99,235,.25)}
+.profile-img{width:100%;height:100%;object-fit:cover;object-position:center;border-radius:50%;display:block;background:#e2e8f0}
+.section-title{text-align:center;margin-bottom:45px}.section-title h2{color:var(--dark);font-size:36px;margin-bottom:8px}.section-title span{display:block;width:55px;height:4px;background:var(--blue);margin:auto;border-radius:5px}
+.about-box,.testimonial{background:#fff;padding:35px;border-radius:15px;box-shadow:0 8px 30px rgba(15,23,42,.07);text-align:center;max-width:900px;margin:auto}
+.about-box p,.card p,.project-card p,.testimonial p{color:#64748b}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:#fff;padding:28px;border-radius:14px;box-shadow:0 7px 25px rgba(15,23,42,.07);transition:.3s}.card:hover{transform:translateY(-5px)}
+.card h3{color:var(--blue);margin-bottom:10px}.skills{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}.skill{background:#fff;border:1px solid #e2e8f0;padding:13px 22px;border-radius:30px;color:var(--dark);font-weight:bold;box-shadow:0 5px 15px rgba(15,23,42,.05)}
+.project-card{max-width:950px;margin:auto;background:#fff;border-radius:18px;padding:40px;box-shadow:0 10px 35px rgba(15,23,42,.08);border-left:5px solid var(--blue)}
+.project-card h3{color:var(--blue);font-size:30px;margin-bottom:25px}.project-card h4{color:var(--dark);margin-top:20px;margin-bottom:5px}
+.flow{margin-top:30px;padding:18px;text-align:center;background:#eff6ff;color:var(--blue);font-size:20px;font-weight:bold;border-radius:10px}
+.testimonial p{font-size:18px;font-style:italic}.contact{background:var(--dark);color:#fff}.contact .section-title h2{color:#fff}
+.contact-info{max-width:850px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.contact-box{background:#1e293b;padding:25px;border-radius:12px;text-align:center}
+.contact-box h3{color:var(--light);margin-bottom:8px}.contact-box a{color:#fff;text-decoration:none;word-break:break-word}.contact-box a:hover{color:var(--light)}
+footer{background:#020617;color:#94a3b8;text-align:center;padding:20px;font-size:14px}
+@media(max-width:900px){.hero-container{grid-template-columns:1fr;text-align:center}.hero-text p{margin:auto auto 30px}.buttons{justify-content:center}.image-container{order:-1}nav ul{gap:10px}}
+@media(max-width:650px){header{padding:15px 5%}nav{flex-direction:column;gap:15px}nav ul{justify-content:center;flex-wrap:wrap}.hero{padding:60px 5%}.hero-text h1{font-size:36px}.hero-text h2{font-size:23px}.image-wrapper{width:220px;height:220px}section{padding:60px 5%}.section-title h2{font-size:30px}.project-card{padding:25px}.contact-info{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><nav><div class="logo">Mohamed <span>Fouad</span></div><ul>
+<li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#testimonials">Testimonials</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></header>
+
+<section class="hero"><div class="hero-container">
+<div class="hero-text"><h4>Hello, I'm</h4><h1>Mohamed Fouad Lotfy Fouad</h1><h2>Data Analyst</h2>
+<p>I turn raw data into useful insights through data cleaning, analysis, visualization, and interactive dashboards.</p>
+<div class="buttons"><a href="#projects" class="btn btn-primary">View My Projects</a><a href="#contact" class="btn btn-secondary">Contact Me</a></div></div>
+<div class="image-container"><div class="image-wrapper"><img src="profile.jpg" alt="Mohamed Fouad" class="profile-img"></div></div>
+</div></section>
+
+<section id="about"><div class="section-container"><div class="section-title"><h2>About Me</h2><span></span></div>
+<div class="about-box"><p>I am a beginner Data Analyst interested in working with data and finding useful insights. I enjoy cleaning, analyzing, and visualizing data using tools like Excel. I am continuously improving my skills through practical projects and learning.</p></div></div></section>
+
+<section id="education"><div class="section-container"><div class="section-title"><h2>Education</h2><span></span></div>
+<div class="cards"><div class="card"><h3>Data Analysis Student</h3><p>Currently developing my skills in Data Analysis, Excel, SQL, and Data Visualization through practical learning and projects.</p></div></div></div></section>
+
+<section id="skills"><div class="section-container"><div class="section-title"><h2>Skills</h2><span></span></div>
+<div class="skills"><div class="skill">Excel</div><div class="skill">Data Cleaning</div><div class="skill">Data Analysis</div><div class="skill">Data Visualization</div><div class="skill">Dashboard Creation</div><div class="skill">SQL</div><div class="skill">Problem Solving</div></div></div></section>
+
+<section id="experience"><div class="section-container"><div class="section-title"><h2>Work Experience</h2><span></span></div>
+<div class="cards"><div class="card"><h3>Data Analysis Projects</h3><p><strong>Beginner / Student</strong></p><br><p>Worked on practical data analysis projects involving data cleaning, analysis, visualization, and dashboard creation using Excel.</p></div></div></div></section>
+
+<section id="services"><div class="section-container"><div class="section-title"><h2>Services</h2><span></span></div>
+<div class="cards"><div class="card"><h3>Data Cleaning</h3><p>Cleaning and organizing raw datasets to make them ready for analysis.</p></div>
+<div class="card"><h3>Data Analysis</h3><p>Analyzing data and extracting useful insights from datasets.</p></div>
+<div class="card"><h3>Excel Dashboards</h3><p>Creating clear and interactive Excel dashboards for data visualization.</p></div>
+<div class="card"><h3>Data Visualization</h3><p>Presenting data using clear charts and visualizations.</p></div></div></div></section>
+
+<section id="projects"><div class="section-container"><div class="section-title"><h2>Projects</h2><span></span></div>
+<div class="project-card"><h3>Disasters Analysis</h3>
+<h4>Goal</h4><p>To analyze disaster data and understand different disaster types, their frequency, and their impact on people and the economy.</p>
+<h4>Role</h4><p>I cleaned and organized the disaster data using Excel, analyzed the data, created an interactive Excel Dashboard, and extracted useful insights.</p>
+<h4>Method</h4><p>I used Excel to clean, organize, and analyze the data, then created a dashboard to visualize disaster trends and their impacts.</p>
+<h4>Result</h4><p>A clear and organized analysis with an interactive Excel Dashboard that helped identify disaster patterns, human impact, and economic impact.</p>
+<div class="flow">Raw Data → Analysis → Insight</div></div></div></section>
+
+<section id="achievements"><div class="section-container"><div class="section-title"><h2>Achievements</h2><span></span></div>
+<div class="cards"><div class="card"><h3>Excel Dashboard</h3><p>Created an interactive Excel Dashboard.</p></div><div class="card"><h3>Data Cleaning</h3><p>Cleaned and organized a real-world dataset.</p></div><div class="card"><h3>Data Insights</h3><p>Extracted useful insights from disaster data.</p></div><div class="card"><h3>Skill Development</h3><p>Improved data analysis and visualization skills.</p></div></div></div></section>
+
+<section id="testimonials"><div class="section-container"><div class="section-title"><h2>Testimonials</h2><span></span></div>
+<div class="testimonial"><p>"A well-organized project with clear data analysis and useful insights."</p><br><strong>Project Feedback</strong></div></div></section>
+
+<section id="contact" class="contact"><div class="section-container"><div class="section-title"><h2>Contact Me</h2><span></span></div>
+<div class="contact-info">
+<div class="contact-box"><h3>Email</h3><a href="mailto:fwshwkhald@gmail.com">fwshwkhald@gmail.com</a></div>
+<div class="contact-box"><h3>Phone</h3><a href="tel:01154844344">01154844344</a></div>
+<div class="contact-box"><h3>LinkedIn</h3><a href="#">Mohamed Fwsh</a></div>
+</div></div></section>
+
+<footer><p>© 2026 Mohamed Fouad Lotfy Fouad. All Rights Reserved.</p></footer>
+</body>
+</html>
